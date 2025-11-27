@@ -10,5 +10,8 @@ Este repositório contém minhas **anotações pessoais do curso.dev**, organiza
 
 - Dia 1 — introdução e apresentação (sem notas),
 - <a id="dia-2">[Dia 2](./dia-2.md)</a> — introdução a Git, GitHub e ao Ambiente de Desenvolvimento, incluindo Codespaces,
-- <a id="glossario">[Glossário](./glossario.md)</a>
+- <a id="dia-3">[Dia 3](./dia-3.md)</a> — 
+- <a id="">[Codespaces](./codespaces.md)</a> — notas pessoais sobre o Codespaces,
+- <a id="instalando-dependencias-linux">[Instalando Dependências no Linux](./instalando-dependencias-linux.md)</a>,
+- <a id="glossario">[Glossário](./glossario.md).</a>
 <!-- - <a id="">[Dia ]()</a> -->
