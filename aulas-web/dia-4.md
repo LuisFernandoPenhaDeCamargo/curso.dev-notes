@@ -95,4 +95,4 @@ Esse desafio será realizado por meio de um site cujo link deverá ser público 
 
 ---
 
-### ⬅️ [Voltar para Dia 4 no README](./README.md#dia-4)
+### ⬅️ [Voltar para Dia 4 no README](../README.md#dia-4)

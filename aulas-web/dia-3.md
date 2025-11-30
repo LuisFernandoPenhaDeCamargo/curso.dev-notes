@@ -27,4 +27,4 @@
 
 ---
 
-### ⬅️ [Voltar para o Dia 3 no README](./README.md#dia-3)
+### ⬅️ [Voltar para o Dia 3 no README](../README.md#dia-3)

@@ -50,4 +50,4 @@ A aula inclui um link para um guia que orienta como economizar créditos no Code
 
 ---
 
-### ⬅️ [Voltar para o Dia 2 no README](./README.md#dia-2)
+### ⬅️ [Voltar para o Dia 2 no README](../README.md#dia-2)
