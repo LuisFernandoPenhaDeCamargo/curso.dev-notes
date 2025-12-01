@@ -38,6 +38,8 @@ Foi utilizada a ferramenta de listagem `ls` para mostrar a presença do diretór
 
 ## <a id="git-log-jogo-sete-erros">Git Log (e o Jogo dos 7 Erros)</a>
 
+
+
 ## <a id="git-commit-escada-infinita">Git Commit (e a Escada Infinita)</a>
 
 ## <a id="git-diff-amend-viagem-tempo">Git Diff e Amend (e a Viagem no Tempo)</a>

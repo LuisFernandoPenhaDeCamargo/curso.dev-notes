@@ -1,17 +1,14 @@
-# Dia 
+# Dia 22
 
 ## Sumário
 
-- [](#)
-- [](#)
-- [](#)
+- [Por que as Migrations existem?](#por-que-migrations-existem)
+- [Migrations por Linha de Comando](#migrations-linha-comando)
 
-## <a id=""></a>
+## <a id="por-que-migrations-existem">Por que as Migrations existem?</a>
 
-## <a id=""></a>
-
-## <a id=""></a>
+## <a id="migrations-linha-comando">Migrations por Linha de Comando</a>
 
 ---
 
-### ⬅️ [Voltar para Dia  no README](../README.md#dia-)
+### ⬅️ [Voltar para Dia 22 no README](../README.md#dia-22)
